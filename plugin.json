@@ -1,0 +1,17 @@
+{
+  "name": "Brain Freeze",
+  "manufacturer": "ECHOSCAPE",
+  "version": "1.2.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "EoYV",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "file32": "VST/brain-freeze-arm32.so",
+  "file64": "VST/brain-freeze-arm64.so",
+  "description": "Brain Freeze: a gain / tone / mix effect for the MPC. Describe your plugin here.",
+  "author": "ECHOSCAPE",
+  "url": "",
+  "license": "MIT"
+}
