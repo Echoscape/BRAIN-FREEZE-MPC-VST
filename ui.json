@@ -1,0 +1,20 @@
+{
+  "kit": { "theme": "cyan", "accent": "ff9fe8ff" },
+  "qlinkGroups": "rows",
+  "pages": [
+    { "name": "FREEZE", "controls": [
+      { "param": "Freeze", "widget": "fader" }, { "param": "Trigger", "widget": "switch" }, { "param": "Hold", "widget": "switch" }, { "param": "Output", "widget": "fader" },
+      { "param": "Buffers", "widget": "knob", "overlay": "menu" }, { "param": "Gap", "widget": "knob", "overlay": "menu" },
+      { "param": "Rotate", "widget": "knob", "overlay": "menu" }, { "param": "Morph", "widget": "switch" },
+      { "param": "Scatter", "widget": "knob" }, { "param": "Width", "widget": "knob" }, { "param": "Space Type", "widget": "switch" }, { "param": "Space", "widget": "fader" },
+      { "param": "Phaser", "widget": "knob" }, { "param": "Chop Rate", "widget": "knob", "overlay": "menu" }, { "param": "Chop", "widget": "knob" }, { "widget": "text", "text": "ECHOSCAPE" }
+    ] },
+    { "name": "COLOR", "controls": [
+      { "param": "Crystal", "widget": "knob" }, { "param": "Robot", "widget": "knob" }, { "param": "Robot Note", "widget": "knob", "overlay": "menu" }, { "param": "Shift", "widget": "knob", "polarity": "bipolar" },
+      { "param": "Filter", "widget": "knob", "overlay": "menu" }, { "param": "Cutoff", "widget": "knob" }, { "param": "Reso", "widget": "knob" }, "empty",
+      { "param": "LFO Rate", "widget": "knob", "overlay": "menu" }, { "param": "LFO Shape", "widget": "knob", "overlay": "menu" },
+      { "param": "LFO>Level", "widget": "knob" }, { "param": "LFO>Cutoff", "widget": "knob", "polarity": "bipolar" }
+    ] }
+  ],
+  "style": { "background": "ff08121c", "text": "fff6eeff", "muted": "ff7aa0b8" }
+}
